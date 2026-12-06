@@ -7,6 +7,7 @@ Biblioteca profesional de conocimiento y aplicaciones.
 
 - [Fundamentos](01-Fundamentos/README.md)
 - [Proyectos Aplicados](04-Proyectos-Aplicados/README.md)
+- [Recursos Educativos](08-Recursos-Educativos/README.md)
 
 ## Catálogo de materiales
 
@@ -19,4 +20,7 @@ Biblioteca profesional de conocimiento y aplicaciones.
 | [Ideas de DS Projects cadena de suministro](01-Fundamentos/DS-F01-Ideas-de-DS-Projects-cadena-de-suministro/README.md) |  |  |
 | [Justificación Proyecciones del Mercado de Valores](01-Fundamentos/DS-F01-Justificaci%C3%B3n-Proyecciones-del-Mercado-de-Valores/README.md) |  |  |
 | [Aplicaciones web para proyectos DS](04-Proyectos-Aplicados/DS-P04-Aplicaciones-Web-Proyectos-DS/README.md) |  |  |
+| [DS Portafolio](08-Recursos-Educativos/DS-E08-DS-Portafolio/README.md) |  |  |
+| [DS Portafolio de DS Projects](08-Recursos-Educativos/DS-E08-DS-Portafolio-de-DS-Projects/README.md) |  |  |
+| [DS Projects para Aprender los Conceptos Básicos](08-Recursos-Educativos/DS-E08-DS-Projects-para-Aprender-los-Conceptos-B%C3%A1sicos/README.md) |  |  |
 <!-- PORTAFOLIO:FIN -->
